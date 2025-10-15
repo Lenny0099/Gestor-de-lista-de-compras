@@ -1,0 +1,33 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+    
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  speech_to_text: ^5.5.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/cometas.jpg
+    - assets/leche.jpg
+    - assets/crisol.png
+    - assets/garza.jpg
+    - assets/home.jpg
+    - assets/salami.jpg
+    - assets/queso.png
+    - assets/cafe.jpg
+    
